@@ -1,0 +1,11 @@
+{
+  "description": "Everly Web Studio - websites for local businesses",
+  "repo": "https://github.com/dipmondalai-arch/register",
+  "owner": {
+    "username": "dipmondalai-arch",
+    "email": "dipmondal.ai@gmail.com"
+  },
+  "record": {
+    "CNAME": "everlywebstudio.netlify.app"
+  }
+}
